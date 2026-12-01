@@ -129,6 +129,20 @@ mamba repoquery depends contur --channel conda-forge
 </details>
 
 
+Optional Dependencies
+---------------------
+
+`contur-feedstock` defines the following [CEP-44] optional
+dependency groups:
+
+| Install | Optional Dependencies |
+| --- | --- |
+| `contur[extras=mysql]` | `pymysql` |
+| `contur[extras=panel]` | `mpld3` `panel` |
+| `contur[extras=spey]` | `iminuit` `spey` |
+
+[CEP-44]: https://github.com/conda/ceps/blob/main/cep-0044.md
+
 
 About conda-forge
 =================

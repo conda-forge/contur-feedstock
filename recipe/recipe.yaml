@@ -17,7 +17,7 @@ source:
     - make-ttkbootstrap-an-optional-dependency.patch
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     - ${{ PYTHON }} -m pip install . -vv
@@ -50,7 +50,7 @@ requirements:
     - click >=8.1.7
     - configobj >=5.0.6
     - matplotlib-base >=3.8
-    - numpy >=1.71
+    - numpy >=1.7.1
     - pandas >=1.4.3
     - pathos >=0.3.2
     - pyslha >=3.2.6

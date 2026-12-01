@@ -12,9 +12,6 @@ package:
 source:
   url: https://pypi.org/packages/source/c/contur/contur-${{ version }}.tar.gz
   sha256: 3cd3d6f38388e3e963340d207881fb402a5a765f43618be4697555c4b2b9df0b
-  patches:
-    # ttkbootstrap is not on conda-forge and is only an optional import upstream
-    - make-ttkbootstrap-an-optional-dependency.patch
 
 build:
   number: 0

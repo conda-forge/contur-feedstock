@@ -57,7 +57,7 @@ requirements:
     - tqdm >=4.66.4
     - uncertainties >=3.2.1
     - autograd >=1.8.0
-    - rivet
+    - rivet >=4.1.5
     # Needed to create "${CONTUR_USER_DIR}/analysis-list" in activate.sh
     - cxx-compiler
     - make

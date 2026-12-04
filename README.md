@@ -209,5 +209,6 @@ Feedstock Maintainers
 =====================
 
 * [@conda-forge/hepmc3](https://github.com/orgs/conda-forge/teams/hepmc3/)
+* [@joes-git](https://github.com/joes-git/)
 * [@matthewfeickert](https://github.com/matthewfeickert/)
 

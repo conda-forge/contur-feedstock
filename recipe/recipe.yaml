@@ -137,5 +137,6 @@ about:
 
 extra:
   recipe-maintainers:
+    - joes-git
     - matthewfeickert
     - conda-forge/hepmc3
